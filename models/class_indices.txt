@@ -1,0 +1,1 @@
+{'Bacterial dermatosis': 0, 'Fungal infections': 1, 'Healthy': 2, 'Hypersensitivity allergic dermatosis': 3}
